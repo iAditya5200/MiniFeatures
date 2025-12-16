@@ -1,0 +1,72 @@
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%
+}
+
+html body {
+    height: 100vh;
+    width: 100%;
+    background: #000;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#card {
+    padding: 5px;
+    height: 60vh;
+    width: 50vh;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.cardContainer {
+    padding: 10px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10%;
+
+}
+
+#img {
+    height: 80%;
+    width: 100%;
+    background-color: bisque;
+    position: relative;
+    overflow: hidden;
+}
+
+#content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#likes {
+    width: 20px;
+    height: 20px;
+}
+
+#no{
+display: inline-block;
+}
+#yes{
+    display: none;
+}
+#desc {
+    width: 85%;
+}
+
+
+#float{
+position: absolute;
+top:50%;
+left:50% ;
+transform: translateX(-50%) scale(0) rotate(60deg);
+transition:all cubic-bezier(.5,.51,1,1.95) 0.4s ;
+}
